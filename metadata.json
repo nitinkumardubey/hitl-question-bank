@@ -1,0 +1,6 @@
+{
+  "name": "Bilingual Question Bank Analyst & PDF Extractor",
+  "description": "Convert solved question-paper PDFs into 100% complete, topic-wise bilingual question banks with step-by-step solutions, discrepancy audit, and Google Docs export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
